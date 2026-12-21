@@ -1,6 +1,6 @@
 <div align="center">
 
-![Banner](https://raw.githubusercontent.com/joaobaptista03/joaobaptista03/main/Banner.gif)
+![Banner](https://raw.githubusercontent.com/joaopedromb03/joaobaptista03/main/Banner.gif)
 
 ---
 
@@ -8,6 +8,6 @@
 
 ---
 
-![Commit Snake](https://github.com/joaobaptista03/joaobaptista03/blob/output/github-contribution-grid-snake-dark.svg)
+![Commit Snake](https://github.com/joaopedromb03/joaobaptista03/blob/output/github-contribution-grid-snake-dark.svg)
 
 </div>
